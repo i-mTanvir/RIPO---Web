@@ -1,0 +1,234 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #192156;
+    background-color: white;
+}
+
+#nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F6F8FA;
+    padding: 15px 40px;
+}
+
+#logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#logo img {
+    width: 50px;
+    height: 50px;
+}
+
+#logo span {
+    font-size: 24px;
+    font-weight: 700;
+    color: #192156;
+}
+
+#nav-links a {
+    text-decoration: none;
+    color: #192156;
+    margin: 0 15px;
+    font-weight: 500;
+}
+
+#main-body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 70px 40px;
+    min-height: 75vh;
+}
+
+#main-left img {
+    width: 100%;
+    max-width: 600px;
+}
+
+#main-right {
+    flex: 1;
+    text-align: center;
+    padding-left: 40px;
+}
+
+#main-right h1 {
+    font-size: 32px;
+    color: #192156;
+}
+
+#main-right p {
+    max-width: 480px;
+    font-size: 15px;
+    text-align: center;
+    margin: 20px auto;
+}
+
+#cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn-primary {
+    background-color: #192156;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-outline {
+    border: 2px solid #192156;
+    color: #192156;
+    background: transparent;
+    padding: 10px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-small {
+    background-color: #192156;
+    color: white;
+    border: none;
+    padding: 6px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#search-services {
+    background-color: #F6F8FA;
+    text-align: center;
+    padding: 50px 0;
+}
+
+#search-services h2 {
+    color: #192156;
+    margin-bottom: 20px;
+}
+
+#search-bar {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+#search-input {
+    padding: 10px;
+    width: 300px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+#our-services {
+    text-align: center;
+    padding: 60px 40px;
+}
+
+#our-services h2 {
+    color: #192156;
+    margin-bottom: 40px;
+}
+
+#service-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    padding: 15px;
+    width: 250px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.card h3 {
+    color: #192156;
+}
+
+.card .price {
+    color: #192156;
+    font-weight: 600;
+}
+
+.card-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+#explore-more {
+    margin-top: 40px;
+}
+
+#contact-section {
+    background-color: #F6F8FA;
+    display: flex;
+    justify-content: space-between;
+    padding: 60px 40px;
+    align-items: center;
+}
+
+#contact-left {
+    width: 60%;
+}
+
+#contact-form input, #contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-family: 'Montserrat', sans-serif;
+}
+
+#footer {
+    background-color: #192156;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: center;
+    padding: 40px;
+    gap: 30px;
+}
+
+#footer div {
+    width: 33%;
+}
+
+#footer a {
+    color: white;
+    text-decoration: none;
+}
+
+#footer-address p {
+    text-align: center;
+}
+
+#footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+
+#footer-bottom {
+    background-color: #192156;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
